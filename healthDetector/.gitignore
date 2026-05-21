@@ -1,0 +1,6 @@
+# Env
+.env
+.venv
+
+#Data 
+data/
